@@ -1,0 +1,13 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+.picture img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.icon {
+    height: 60px;
+    width: 0px;
+}
